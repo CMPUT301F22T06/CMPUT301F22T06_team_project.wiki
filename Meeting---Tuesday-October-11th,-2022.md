@@ -1,5 +1,5 @@
-Meeting to order at 6:32
-Meeting closed at time\
+Meeting to order at 6:32\
+Meeting closed at 8:05
 
 ### Present:
 Shammy\
