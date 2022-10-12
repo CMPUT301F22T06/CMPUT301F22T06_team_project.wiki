@@ -1,10 +1,11 @@
 Meeting to order at 6:32
 
-Present:
+# Present:
 Shammy
 Kirk
 Joel
 Devin
 Saheel
 
-Topic: CRC Cards
+# Topic:
+CRC Cards
