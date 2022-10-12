@@ -1,5 +1,5 @@
 Meeting to order at 6:00
-Meeting closed at 8:20
+Meeting closed at 8:20\n
 -Created User stories and assigned risk levels and weights based on work 
 -Created a rough outline of the app interface and navigation
 -Decided on software for wire flow diagram
