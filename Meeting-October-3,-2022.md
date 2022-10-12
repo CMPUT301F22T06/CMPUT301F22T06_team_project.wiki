@@ -7,7 +7,7 @@ Kirk\
 Saheel\
 Joel\
 Shammy\
-Kevin\\
+Kevin\
 
 ### Topics
 -Created User stories and assigned risk levels and weights based on work 
