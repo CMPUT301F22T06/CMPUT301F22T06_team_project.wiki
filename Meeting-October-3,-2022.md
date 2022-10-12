@@ -18,7 +18,7 @@ Kevin\
 ![20221003_192003](https://user-images.githubusercontent.com/74264746/195228980-ae1b15d8-97d3-4f82-a9d1-02ad24d980f7.JPG)
 
 
-KENG WONG QUESTION(S) TO ASK
+### KENG WONG QUESTION(S) TO ASK
 
 - Do we have to show the calendar in the app or show the event in an external calendar app? 
 A: No only the internal app
