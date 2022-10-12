@@ -1,4 +1,5 @@
 Meeting to order at 6:32
+Meeting closed at time
 
 ### Present:
 Shammy
