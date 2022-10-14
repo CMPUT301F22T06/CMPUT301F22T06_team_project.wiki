@@ -15,7 +15,7 @@ CRC Cards -
 ![crc2](https://user-images.githubusercontent.com/86170980/195232359-7822c379-4de7-45a4-91c3-b31646239238.png)
 
 
-Questions/Assumptions\
+### Questions/Assumptions:
 You can create a meal plan with recipes despite not having the ingredients/ for those recipes./
 A: safe assumption /
 What details do you want to be able to edit for recipies?/
