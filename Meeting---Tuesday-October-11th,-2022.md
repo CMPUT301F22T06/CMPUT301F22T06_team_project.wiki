@@ -15,14 +15,14 @@ CRC Cards -
 ![crc2](https://user-images.githubusercontent.com/86170980/195232359-7822c379-4de7-45a4-91c3-b31646239238.png)
 
 
-Questions/Assumptions
-You can create a meal plan with recipes despite not having the ingredients for those recipes.
-A: safe assumption 
-What details do you want to be able to edit for recipies?
-A: everything
-What details do you want to be able to edit for ingredients?
-A: Everything
-How far do you want to meal plan for?
-A: Atleast 7 days but user defined 
-What is an ingredient category?
-A: User defined list (a choice for example protein produce )
+Questions/Assumptions\
+You can create a meal plan with recipes despite not having the ingredients/ for those recipes./
+A: safe assumption /
+What details do you want to be able to edit for recipies?/
+A: everything/
+What details do you want to be able to edit for ingredients?/
+A: Everything/
+How far do you want to meal plan for?/
+A: Atleast 7 days but user defined /
+What is an ingredient category?/
+A: User defined list (a choice for example protein produce )/
