@@ -2,12 +2,12 @@ Meeting to order at 6:00\
 Meeting closed at 8:20\\
 
 ## Present:
-- [ ] Devin
-- [ ] Kirk
-- [ ] Saheel
-- [ ] Joel
-- [ ] Shammy
-- [ ] Kevin
+- [x] Devin
+- [x] Kirk
+- [x] Saheel
+- [x] Joel
+- [x] Shammy
+- [x] Kevin
 
 ## Topics
 -Created User stories and assigned risk levels and weights based on work 
