@@ -1,12 +1,13 @@
 Meeting to order at 6:32\
 Meeting closed at 8:05
 
-### Present:
-Shammy\
-Kirk\
-Joel\
-Devin\
-Saheel
+## Present:
+- [x] Devin
+- [x] Kirk
+- [x] Saheel
+- [x] Joel
+- [x] Shammy
+- [ ] Kevin (valid excuse - still completed assigned UI mockup)
 
 ### Topic:
 CRC Cards -
