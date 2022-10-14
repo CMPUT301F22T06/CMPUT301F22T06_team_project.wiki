@@ -1,15 +1,15 @@
 Meeting to order at 6:00\
 Meeting closed at 8:20\\
 
-### Present:
-Devin\
-Kirk\
-Saheel\
-Joel\
-Shammy\
-Kevin
+## Present:
+- [ ] Devin
+- [ ] Kirk
+- [ ] Saheel
+- [ ] Joel
+- [ ] Shammy
+- [ ] Kevin
 
-### Topics
+## Topics
 -Created User stories and assigned risk levels and weights based on work 
 -Created a rough outline of the app interface and navigation
 -Decided on software for wire flow diagram
@@ -18,7 +18,7 @@ Kevin
 ![20221003_192003](https://user-images.githubusercontent.com/74264746/195228980-ae1b15d8-97d3-4f82-a9d1-02ad24d980f7.JPG)
 
 
-### KENG WONG QUESTION(S) TO ASK
+## KENG WONG QUESTION(S) TO ASK
 
 - Do we have to show the calendar in the app or show the event in an external calendar app? 
 A: No only the internal app
