@@ -16,15 +16,21 @@ CRC Cards -
 
 
 ### Questions/Assumptions:
-You can create a meal plan with recipes despite not having the ingredients/ 
+You can create a meal plan with recipes despite not having the ingredients for those recipes.
 
-for those recipes./
-A: safe assumption /
-What details do you want to be able to edit for recipies?/
-A: everything/
-What details do you want to be able to edit for ingredients?/
-A: Everything/
-How far do you want to meal plan for?/
-A: Atleast 7 days but user defined /
-What is an ingredient category?/
-A: User defined list (a choice for example protein produce )/
+A: safe assumption
+
+What details do you want to be able to edit for recipes?
+
+A: everything
+
+What details do you want to be able to edit for ingredients?
+A: Everything
+
+How far do you want to meal plan for?
+A: Atleast 7 days but user defined
+
+What is an ingredient category?
+
+A: User defined list (a choice for example protein produce )
+
