@@ -16,7 +16,9 @@ CRC Cards -
 
 
 ### Questions/Assumptions:
-You can create a meal plan with recipes despite not having the ingredients/ for those recipes./
+You can create a meal plan with recipes despite not having the ingredients/ 
+
+for those recipes./
 A: safe assumption /
 What details do you want to be able to edit for recipies?/
 A: everything/
