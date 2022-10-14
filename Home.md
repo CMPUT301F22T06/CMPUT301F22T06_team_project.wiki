@@ -14,8 +14,8 @@ Kevin
 3.Part 4 -[Final Checkpoint](https://github.com/CMPUT301F22T06/CMPUT301F22T06_team_project/milestone/3)
 
 ## CRC Cards:
-| Ingredient  [Abstract]                |
+| Ingredient  [Abstract]                               |
 | ------------- |:-------------:| --------------------:|
-| Hold ingredient attributes    | IngredientView |
-|                                     | IngredientController |
-|                               |             |
+| Hold ingredient attributes    | IngredientView       |
+|                               | IngredientController |
+|                               |                      |
