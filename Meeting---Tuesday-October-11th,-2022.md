@@ -9,12 +9,6 @@ Meeting closed at 8:05
 - [x] Shammy
 - [ ] Kevin (valid excuse - still completed assigned UI mockup)
 
-### Topic:
-CRC Cards -
-
-![crc1](https://user-images.githubusercontent.com/86170980/195232349-89be3cfc-0cc2-495b-9131-1fed83931a55.png)
-![crc2](https://user-images.githubusercontent.com/86170980/195232359-7822c379-4de7-45a4-91c3-b31646239238.png)
-
 ### Takeaways
 - Ensure to fully document meeting minutes in every meeting from now on
 - Ensure all user story backlog issues are assigned to group members
