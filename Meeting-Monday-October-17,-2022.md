@@ -1,12 +1,16 @@
 Meeting to order at Time\
 Meeting closed at Time
 
-### Present:
-Kirk\
-Joel\
-Devin
+## Present:
+- [x] Devin
+- [x] Kirk
+- [x] Saheel
+- [x] Joel
+- [x] Shammy
+- [x] Kevin
 
-### Topics:
+
+## Topics:
 Preliminary programming
 
-### Questions/Assumptions:
+## Questions/Assumptions:
