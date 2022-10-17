@@ -11,6 +11,10 @@ Meeting closed at Time
 
 
 ## Topics:
-Preliminary programming
+- Preliminary programming
+- Review CRC cards as a group - begin implementing classes
+- Setup Navigation skeleton and create each required fragment in design wireframe 
+
+
 
 ## Questions/Assumptions:
