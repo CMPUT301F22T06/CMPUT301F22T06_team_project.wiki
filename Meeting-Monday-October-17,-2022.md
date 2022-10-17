@@ -3,7 +3,8 @@ Meeting closed at Time
 
 ### Present:
 Kirk\
-Joel
+Joel\
+Devin
 
 ### Topics:
 
