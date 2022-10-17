@@ -7,5 +7,6 @@ Joel\
 Devin
 
 ### Topics:
+Preliminary programming
 
 ### Questions/Assumptions:
