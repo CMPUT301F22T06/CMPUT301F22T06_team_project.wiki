@@ -1,4 +1,4 @@
-Meeting to order at Time\
+Meeting to order at 5:30\
 Meeting closed at Time
 
 ## Present:
