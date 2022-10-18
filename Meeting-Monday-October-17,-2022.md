@@ -20,8 +20,5 @@ Meeting closed at Time
 
 ## Questions/Assumptions
 -How many categories can an ingredient have?
+-What do want to be able to do with the prototype?
 
-
-
-
-## Questions/Assumptions:
