@@ -21,4 +21,4 @@ Meeting closed at Time
 ## Questions/Assumptions
 -How many categories can an ingredient have?
 -What do you want to be able to do with the prototype?
-
+-Do you want recipe categories to be the same as ingredient categories?
