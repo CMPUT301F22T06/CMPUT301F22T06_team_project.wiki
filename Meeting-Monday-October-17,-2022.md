@@ -18,6 +18,9 @@ Meeting closed at Time
 - Figure out strange package name change issues causing Resource file not to be found in some team members IDE
 - _**Snake case for coding**_
 
+Work-in-progress
+![wip](https://user-images.githubusercontent.com/86170980/196317587-85234421-f6ed-4fbc-99a4-f87c87b55495.png)
+
 
 ## Questions/Assumptions
 -How many categories can an ingredient have?
