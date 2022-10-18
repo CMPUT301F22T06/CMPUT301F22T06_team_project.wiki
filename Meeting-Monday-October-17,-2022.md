@@ -16,6 +16,7 @@ Meeting closed at Time
 - Begin UML Diagram
 - Setup Navigation skeleton and create each required fragment in design wireframe 
 - Figure out strange package name change issues causing Resource file not to be found in some team members IDE
+- _**Snake case for coding**_
 
 
 ## Questions/Assumptions
