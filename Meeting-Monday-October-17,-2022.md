@@ -14,6 +14,8 @@ Meeting closed at Time
 - Preliminary programming
 - Review CRC cards as a group - begin implementing classes
 - Setup Navigation skeleton and create each required fragment in design wireframe 
+- Figure out strange package name change issues causing Resource file not to be found in some team members IDE
+
 
 
 
