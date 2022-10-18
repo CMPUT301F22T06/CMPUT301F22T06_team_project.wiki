@@ -17,6 +17,10 @@ Meeting closed at Time
 - Figure out strange package name change issues causing Resource file not to be found in some team members IDE
 
 
+##Qustion/Assumptions
+-How many categories can an ingredient have?
+
+
 
 
 ## Questions/Assumptions:
