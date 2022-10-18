@@ -13,11 +13,12 @@ Meeting closed at Time
 ## Topics:
 - Preliminary programming
 - Review CRC cards as a group - begin implementing classes
+- Begin UML Diagram
 - Setup Navigation skeleton and create each required fragment in design wireframe 
 - Figure out strange package name change issues causing Resource file not to be found in some team members IDE
 
 
-##Qustion/Assumptions
+## Questions/Assumptions
 -How many categories can an ingredient have?
 
 
