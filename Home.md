@@ -14,11 +14,14 @@ Kevin
 3.Part 4 -[Final Checkpoint](https://github.com/CMPUT301F22T06/CMPUT301F22T06_team_project/milestone/3)
 
 ## CRC Cards:
-![AppCRCRough_Oct_14_Page_3](https://user-images.githubusercontent.com/28939664/195919633-7e47c65a-ee4c-4b16-a3fe-bec1ef1e644e.jpg)
-![AppCRCRough_Oct_14_Page_4](https://user-images.githubusercontent.com/28939664/195919646-d179106d-62a6-4fcb-8953-e6bb4c9f4cd3.jpg)
-![AppCRCRough_Oct_14_Page_1](https://user-images.githubusercontent.com/28939664/195919651-6b4b02a9-4f50-4468-a9d0-d2c259c6102a.jpg)
-![AppCRCRough_Oct_14_Page_2](https://user-images.githubusercontent.com/28939664/195919656-fadc5915-8ad1-4ba8-a0bb-fe0630060686.jpg)
-![crc3](https://user-images.githubusercontent.com/86170980/196311500-cb1deae7-2e5a-4ac9-9d3b-3463f158828b.png)
+![newcrc1](https://user-images.githubusercontent.com/86170980/196312727-fcd9d637-ebec-457c-a522-463e48ead2d9.png)
+![newcrc2](https://user-images.githubusercontent.com/86170980/196312737-6c4da785-df8e-4d4d-aa52-81af45e6aa41.png)
+![newcrc3](https://user-images.githubusercontent.com/86170980/196312792-1d1dfd84-a272-4b9b-940f-367e2ca7a0be.png)
+![newcrc4](https://user-images.githubusercontent.com/86170980/196312810-ead63302-23f8-4cfd-978d-6c6bb5a80325.png)
+![newcrc5](https://user-images.githubusercontent.com/86170980/196312819-e859e857-f252-4237-8145-4d1b141fd649.png)
+
+
+
 
 
 ## User flow Wire frame:
