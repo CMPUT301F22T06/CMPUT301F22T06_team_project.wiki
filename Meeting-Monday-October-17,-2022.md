@@ -17,7 +17,10 @@ Meeting closed at 9:00
 - Setup Navigation skeleton and create each required fragment in design wireframe 
 - Figure out strange package name change issues causing Resource file not to be found in some team members IDE
 - _**Snake case for coding**_
-- Deleted previous shap classes from project
+- Deleted previous shape classes from project
+
+## TODO:
+- Draft testable user stories for each user story to ensure design requirements are satisfied
 
 Work-in-progress
 ![wip](https://user-images.githubusercontent.com/86170980/196317587-85234421-f6ed-4fbc-99a4-f87c87b55495.png)
