@@ -33,4 +33,5 @@ A: Atleast 7 days but user defined
 What is an ingredient category?
 
 A: User defined list (a choice for example protein produce )
+TA: User selects from already creates list of categories
 
