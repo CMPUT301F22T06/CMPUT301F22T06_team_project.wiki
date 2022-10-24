@@ -2,11 +2,12 @@ Meeting to order at 6:32\
 Meeting closed at 8:05
 
 ### Present:
-Shammy\
-Kirk\
-Joel\
-Devin\
-Saheel
+- [X] Shammy
+- [X] Kirk
+- [X] Joel
+- [X] Devin
+- [X] Saheel
+- [ ] Kevin
 
 ### Topic:
 CRC Cards -
