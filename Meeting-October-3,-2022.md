@@ -1,5 +1,5 @@
 Meeting to order at 6:00\
-Meeting closed at 8:20\
+Meeting closed at 8:20
 
 ## Present:
 - [x] Devin
