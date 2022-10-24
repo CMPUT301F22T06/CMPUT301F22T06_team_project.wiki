@@ -10,13 +10,29 @@ Meeting closed at HH:MM
 - [X] Kevin
 
 
-## Topics:
-- SCRUM Meeting
-- Review progress
-- Continue code
+# Topics:
+## SCRUM Meeting Minutes 
+
 
 ## TODO:
+- Find a Color theme
+- Gather image vector assets 
+- Rearrange wiki to include separate pages for UML, CRC, and Wireframe
+- Think of edge cases for each user story 
 
+## Discussion 
+#### Determined how to organize Ingredients:
+- Fruit
+- Vegetable
+- Meat
+- Dairy
+- Lipid
+
+#### Determined how to organize recipes:
+- Breakfast
+- Lunch  
+- Dinner 
+- Dessert
 
 ## Questions/Assumptions
 
