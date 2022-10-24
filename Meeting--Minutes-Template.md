@@ -1,0 +1,20 @@
+Meeting to order at HH:MM\
+Meeting closed at HH:MM
+
+## Present:
+- [] Devin
+- [] Kirk
+- [] Saheel
+- [] Joel
+- [] Shammy
+- [] Kevin
+
+
+## Topics:
+
+
+## TODO:
+
+
+## Questions/Assumptions
+
