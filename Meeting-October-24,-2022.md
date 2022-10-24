@@ -1,13 +1,13 @@
-Meeting to order at HH:MM\
+Meeting to order at 5:18\
 Meeting closed at HH:MM
 
 ## Present:
-- [ ] Devin
-- [ ] Kirk
-- [ ] Saheel
-- [ ] Joel
-- [ ] Shammy
-- [ ] Kevin
+- [X] Devin
+- [X] Kirk -- Remote
+- [X] Saheel
+- [X] Joel
+- [X] Shammy
+- [X] Kevin
 
 
 ## Topics:
