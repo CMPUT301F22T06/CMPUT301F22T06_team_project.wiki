@@ -27,6 +27,8 @@ Meeting closed at HH:MM
 - Meat
 - Dairy
 - Lipid
+- Grain
+- Spice
 
 #### Determined how to organize recipes:
 - Breakfast
