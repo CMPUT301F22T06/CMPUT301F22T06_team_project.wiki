@@ -37,10 +37,12 @@ No
 
 ### Joel (jak1):  
 1. What did you do?\
-
+Icon and styling - coloring of app
+Importing custom font and creating custom theme
 2. What are you going to do?\
-
+Update the UML diagram to reflect current app state
 3. Is anything stopping you from doing this work?\
+No
 
 
 ### Kirk (rieberg1): 
