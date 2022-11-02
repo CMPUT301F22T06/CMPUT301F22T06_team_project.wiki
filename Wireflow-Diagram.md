@@ -1,1 +1,1 @@
-![WireflowDiagram](https://user-images.githubusercontent.com/68200870/199387641-7dd8acf4-596e-4f76-9729-613fb9d99bc4.png)
+![wireframe](https://user-images.githubusercontent.com/68200870/199399203-78576938-eb7a-4045-a40a-acdc87fb53b2.png)
