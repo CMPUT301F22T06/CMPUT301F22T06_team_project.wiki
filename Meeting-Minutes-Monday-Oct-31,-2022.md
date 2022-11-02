@@ -1,7 +1,7 @@
 
 
-Meeting to order at 5:20\
-Meeting closed at 7:00
+Meeting to order at 5:20pm\
+Meeting closed at 7:00pm
 
 ## Present:
 - [X] Devin
