@@ -26,4 +26,5 @@ Kevin
 
 ## User flow Wire frame:
 ![Wireframe_Oct_10](https://user-images.githubusercontent.com/28939664/195922029-9690d386-5d45-4ec0-ab32-83939ac49e76.png)
+![Wireframe_November_1](https://user-images.githubusercontent.com/68200870/199387411-65b6c83e-fb70-4cf4-a38e-cd24b1957622.png)
 
