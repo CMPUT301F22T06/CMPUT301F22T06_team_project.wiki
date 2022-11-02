@@ -16,7 +16,6 @@ Meeting closed at 7:00pm
 ## SCRUM Meeting Minutes 
 ### Devin (headrick): 
 1. What did you do?\
-Nothing
 YAML setup CI/CD now in github action working 
 2. What are you going to do?\
 Finish up ingredient add/edit integration with DB
@@ -38,9 +37,9 @@ no
 Worked on UML 
 UI bug fixes - button text cover resolved 
 2. What are you going to do?\
-Open to any task 
+Finish updating UML with Shammy, open to any task after
 3. Is anything stopping you from doing this work?\
-
+no
 
 ### Kirk (rieberg1): 
 1. What did you do?\
