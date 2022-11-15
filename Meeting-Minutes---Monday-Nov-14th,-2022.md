@@ -73,7 +73,9 @@ Invalidate cache
 Check if it crashes on laptop 
 Joel - Didnt see changes in ingredient item in DB 
 Local recyclerview changes locally but not in firestore db - Name not changing locally though 
-Check if its a version problem with main
+Check if its a version problem with main\
+
+Need to inform the user if there is no internet connection and warn them not to edit anything. 
 
 ## Discussion 
 
