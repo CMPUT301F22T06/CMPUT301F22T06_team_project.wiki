@@ -14,9 +14,11 @@ Meeting closed at 6:10
 ## SCRUM Meeting Minutes 
 ### Devin (headrick): 
 1. What did you do?\
-
+ Setup the meal planner and shopping card UI 
 2. What are you going to do?\
-
+ Finish setting up the meal planner UI.
+ Implement the meal model class.
+ Refactor and clean up all app code.
 3. Is anything stopping you from doing this work?\
 
 
