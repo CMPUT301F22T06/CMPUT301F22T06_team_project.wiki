@@ -82,6 +82,7 @@ User story acceptance criteria needs to be done - Dont just redefine user story
 Ensure there are checks in the add/edit dialogs that prevent the user from entering invalid data (wrong type, remove pre and post white spaces, character / number limit, type of characters etc.)
 Ensure all unit tests pass. Cannot just test getters and setters 
 Ensure all issues on the wiki are resolved - All user stories must be satisfied
+Update all variables names to be explicit (i.e. mIngredients to adapterIngredientsList)
 
 WHAT NEEDS TO BE DONE BEFORE SUBMISSION MONDAY:
 Update all data to be ‘realistic’
