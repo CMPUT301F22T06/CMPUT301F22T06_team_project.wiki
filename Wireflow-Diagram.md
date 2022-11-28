@@ -1,1 +1,2 @@
-![wireframe](https://user-images.githubusercontent.com/68200870/199864022-179e5ebc-9b0d-4357-9240-92ade6610365.png)
+![wire frame image](https://user-images.githubusercontent.com/68200870/204396412-04186108-aca5-4c6b-af12-7b1905b90a9f.png)
+<img width="2033" alt="Meal plan project" src="https://user-images.githubusercontent.com/68200870/204396481-8d9b55e8-b154-45b2-987a-a51764ed063b.png">
