@@ -14,11 +14,15 @@ Kevin
 3.Part 4 -[Final Checkpoint](https://github.com/CMPUT301F22T06/CMPUT301F22T06_team_project/milestone/3)
 
 ## CRC Cards:
-![newcrc1](https://user-images.githubusercontent.com/86170980/196312727-fcd9d637-ebec-457c-a522-463e48ead2d9.png)
-![newcrc2](https://user-images.githubusercontent.com/86170980/196312737-6c4da785-df8e-4d4d-aa52-81af45e6aa41.png)
-![newcrc3](https://user-images.githubusercontent.com/86170980/196312792-1d1dfd84-a272-4b9b-940f-367e2ca7a0be.png)
-![newcrc4](https://user-images.githubusercontent.com/86170980/196312810-ead63302-23f8-4cfd-978d-6c6bb5a80325.png)
-![newcrc5](https://user-images.githubusercontent.com/86170980/196312819-e859e857-f252-4237-8145-4d1b141fd649.png)
+![12](https://user-images.githubusercontent.com/86170980/204244527-e04c74f2-7602-4c4b-a672-0c605190ea01.jpg)
+![34](https://user-images.githubusercontent.com/86170980/204244549-91768594-aa99-40af-b2ff-034a510553ad.jpg)
+![567](https://user-images.githubusercontent.com/86170980/204244558-b46a2d68-26f4-47d4-a379-290dca339061.jpg)
+![8910](https://user-images.githubusercontent.com/86170980/204244579-64b5fcc7-9096-4e07-a456-d7d130986888.jpg)
+![111213](https://user-images.githubusercontent.com/86170980/204244600-bd392025-46b3-46ac-89cd-911a9912f417.jpg)
+![141516](https://user-images.githubusercontent.com/86170980/204244621-79f491ef-76ea-4e7e-83d8-4e9a0ba255c2.jpg)
+![171819](https://user-images.githubusercontent.com/86170980/204244637-8249e2e7-6bad-4e7e-ac9c-6023e3212e74.jpg)
+![20](https://user-images.githubusercontent.com/86170980/204244652-7e7e8b5f-196e-4a43-9562-834cb921571a.jpg)
+
 
 
 
