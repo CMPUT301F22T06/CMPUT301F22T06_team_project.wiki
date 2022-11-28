@@ -29,6 +29,7 @@ Kevin
 
 
 ## User flow Wire frame:
-![image](https://user-images.githubusercontent.com/68200870/204396259-c6d109f8-101a-4b79-b46d-caf1ef7458bb.png)
+Check the actual wire frame page for a clearer version
+![wire frame](https://user-images.githubusercontent.com/68200870/204396259-c6d109f8-101a-4b79-b46d-caf1ef7458bb.png)
 
 
